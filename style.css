@@ -1,0 +1,20 @@
+:root { --bg:#0a1130; --bg2:#2d4178; --fg:#eef0ff; --muted:#aab3dd; --accent:#f4f77a; --dew:#77eedd; --rule:rgba(255,255,255,.14); }
+* { box-sizing:border-box; }
+html,body { margin:0; }
+body { min-height:100vh; background:linear-gradient(#0a1130,#1b2a5c 60%,#2d4178) fixed; color:var(--fg);
+  font:16px/1.65 "Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif; padding:40px max(18px,env(safe-area-inset-left)) 64px; }
+main { max-width:660px; margin:0 auto; }
+a { color:var(--dew); }
+.brand { display:flex; align-items:center; gap:14px; margin-bottom:28px; text-decoration:none; color:var(--fg); }
+.brand img { width:56px; height:56px; border-radius:14px; }
+.brand b { font-size:22px; font-weight:600; }
+h1 { font-size:34px; line-height:1.15; margin:0 0 10px; font-weight:600; text-wrap:balance; }
+h1 em { font-style:normal; color:var(--accent); }
+.lede { font-size:19px; color:var(--muted); margin:0 0 28px; }
+h2 { font-size:18px; font-weight:600; margin:30px 0 8px; padding-top:18px; border-top:1px solid var(--rule); }
+p, ul { margin:0 0 12px; } ul { padding-left:20px; } li { margin:4px 0; }
+.meta { font-size:13px; color:var(--muted); }
+.cta { display:inline-block; background:var(--accent); color:#1b1236; font-weight:600; padding:12px 22px; border-radius:999px; text-decoration:none; margin:8px 0 20px; }
+.shots { display:flex; gap:12px; overflow-x:auto; padding-bottom:6px; margin:10px 0 24px; }
+.shots img { height:340px; border-radius:16px; }
+footer { margin-top:40px; font-size:13px; color:var(--muted); }
